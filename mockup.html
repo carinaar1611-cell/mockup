@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Mockup Saco de Ração — Ecobites</title>
+
+<!-- Tailwind CDN -->
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;800&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --blue: #0047AB;
+    --blue-dark: #002366;
+    --yellow: #FFF36B;
+    --muted: #6b7280;
+    --paper-white: #ffffff;
+  }
+  body { font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial; background:#f3f4f6; padding:24px; }
+  .bag { width: 1200px; height: 1600px; margin: 0 auto; background:var(--paper-white); border-radius:28px; box-shadow:0 20px 60px rgba(2,6,23,.15); overflow:hidden; display:grid; grid-template-rows: 220px 1fr 220px;}
+  .top { background: linear-gradient(180deg, var(--yellow) 0%, #fff7b0 100%); padding:28px; display:flex; align-items:center; gap:22px; }
+  .logo { height:110px; }
+  .brand-title { font-family: 'Poppins', Inter, Arial; font-weight:800; color:var(--blue-dark); font-size:34px; line-height:1; }
+  .slogan { color:var(--blue); font-weight:600; font-size:13px; margin-top:6px; }
+  .hero { padding:36px; display:flex; gap:24px; align-items:flex-start; }
+  .left { flex:1; }
+  .product-name { font-family:'Poppins', Inter; color:var(--blue); font-size:44px; font-weight:800; letter-spacing:-1px; }
+  .subtitle { color:var(--muted); margin-top:8px; }
+  .badge { margin-top:18px; display:inline-block; background:var(--yellow); color:var(--blue-dark); padding:10px 14px; border-radius:12px; font-weight:700; box-shadow: 0 8px 20px rgba(2,6,23,.08);}
+  .weight { margin-top:12px; font-weight:700; color:var(--blue-dark); }
+  .right { width:420px; display:flex; flex-direction:column; gap:12px; align-items:center; }
+  .illustr { width:360px; height:360px; border-radius:16px; background: linear-gradient(135deg,#fff 0%, #f9fafb 100%); display:flex; align-items:center; justify-content:center; box-shadow:0 10px 30px rgba(2,6,23,.08);}
+  .panel { padding:18px; background:#fff; border-radius:12px; width:100%; box-shadow:0 8px 20px rgba(2,6,23,.06); }
+  .nutrition { padding:22px; display:flex; gap:18px; justify-content:space-between; }
+  .nut-item { background:#fff; border-radius:10px; padding:12px; width:32%; text-align:center; box-shadow: inset 0 -1px 0 rgba(0,0,0,0.02); }
+  .nut-item strong{display:block; color:var(--blue-dark); font-size:18px;}
+  .footer { background:#fff7e0; padding:22px; display:flex; justify-content:space-between; align-items:center; gap:12px; }
+  .qr-wrap { width:200px; text-align:center; }
+  .qr { width:170px; height:170px; background:white; padding:8px; border-radius:10px; box-shadow:0 8px 20px rgba(2,6,23,.07); display:inline-block; }
+  .info { color:var(--muted); font-size:13px; max-width:700px; }
+  .small { font-size:12px; color:var(--muted); margin-top:6px; }
+  .download { margin:18px auto; display:flex; gap:12px; justify-content:center; }
+  /* print-safe size suggestion */
+  @media print {
+    body { background:#fff; padding:0; }
+    .bag { box-shadow:none; margin:0; border-radius:0; page-break-after:always; }
+  }
+</style>
+</head>
+<body>
+
+<div class="max-w-4xl mx-auto">
+  <h2 class="text-2xl font-semibold mb-4" style="color:var(--blue)">Mockup do Saco de Ração — Ecobites</h2>
+  <p class="small">Exemplo de layout frontal do saco de ração (fácil de adaptar a impressoras ou fornecedores de packaging). O QR acima aponta para a página de rastreabilidade (trace.html?lote=EB2025-0034).</p>
+
+  <div id="bag" class="bag mt-6">
+    <!-- TOP -->
+    <div class="top">
+      <img id="logo" src="assets/logo-dog.png" alt="logo" class="logo" onerror="this.style.display='none'"/>
+      <div>
+        <div class="brand-title">Ecobites</div>
+        <div class="slogan">EAT CLEAN. BARK GREEN.</div>
+      </div>
+      <div style="margin-left:auto; text-align:right;">
+        <div style="font-weight:700; color:var(--blue-dark); font-size:18px">Ração Circular</div>
+        <div style="font-size:13px; color:var(--muted)">Complete & Balanced • Adult Dogs</div>
+      </div>
+    </div>
+
+    <!-- HERO -->
+    <div class="hero">
+      <div class="left">
+        <div class="product-name">EcoBites — Circular Adult</div>
+        <div class="subtitle">High-quality dry food made from rescued fruits, cereals and vegetables. Vet-formulated for balanced nutrition.</div>
+
+        <div class="badge">Made with 65kg rescued ingredients (Lote EB2025-0034)</div>
+        <div class="weight">Available: 1kg • 3kg • 10kg</div>
+
+        <div class="panel mt-6">
+          <h4 style="color:var(--blue); font-weight:700; margin-bottom:8px;">Key Benefits</h4>
+          <div class="grid grid-cols-3 gap-4">
+            <div class="nut-item"><strong>Protein</strong><span class="text-sm">26%</span></div>
+            <div class="nut-item"><strong>Fiber</strong><span class="text-sm">4.5%</span></div>
+            <div class="nut-item"><strong>Fat</strong><span class="text-sm">10%</span></div>
+          </div>
+        </div>
+
+        <div class="panel mt-4">
+          <h4 style="color:var(--blue); font-weight:700; margin-bottom:8px;">Feeding Guide</h4>
+          <p class="small">1-5 kg: 40-95 g/day • 6-10 kg: 95-165 g/day • 11-25 kg: 165-300 g/day. Ajustar conforme atividade e recomendação do veterinário.</p>
+        </div>
+      </div>
+
+      <div class="right">
+        <div class="illustr">
+          <!-- placeholder illustration -->
+          <svg width="300" height="300" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+            <rect width="100%" height="100%" rx="18" fill="#fff"/>
+            <g transform="translate(20,20)">
+              <circle cx="120" cy="90" r="70" fill="#f8fafc"/>
+              <path d="M60 190c10-20 40-30 80-30s70 10 80 30" stroke="#e6eefb" stroke-width="18" stroke-linecap="round" fill="none"/>
+              <text x="0" y="260" fill="#cbd5e1" font-size="18" font-family="Inter">(illustration placeholder)</text>
+            </g>
+          </svg>
+        </div>
+
+        <div class="panel" style="width:100%; text-align:center;">
+          <div style="font-weight:700; color:var(--blue-dark); margin-bottom:8px;">Scan to trace</div>
+          <div class="qr-wrap">
+            <img id="qr" class="qr" src="" alt="QR code" />
+            <div class="small" id="qrText" style="color:var(--blue-dark); margin-top:8px;">Lote: EB2025-0034</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+      <div>
+        <div style="font-weight:700; color:var(--blue-dark)">Ingredients</div>
+        <div class="small info">Oats, dried apple, carrot powder, pea protein, vegetable oil, vitamins & minerals. Contains no artificial preservatives.</div>
+      </div>
+
+      <div style="text-align:right;">
+        <div style="font-weight:700; color:var(--blue-dark)">Impact</div>
+        <div class="small">65 kg rescued • 120 kg CO₂ avoided • Partner: Animais com Futuro</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="download">
+    <button id="downloadBtn" class="px-4 py-2 rounded shadow" style="background:var(--blue); color:white;">Download PNG</button>
+    <button id="openLabelBtn" class="px-4 py-2 border rounded" style="background:var(--yellow); color:var(--blue-dark);">Open Label (label.html)</button>
+  </div>
+
+  <p class="text-xs text-gray-500 mt-4">Instruções de impressão: para impressão profissional, exporta PNG em 300 DPI em 4000×5333 px (proporção 3:4) — este mockup tem 1200×1600 px; podes usar software de edição para redimensionar sem perder marcação.</p>
+</div>
+
+<!-- html2canvas for download -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js" integrity="sha512-BNa3rY+2bAQb6ZQp0pP5r6I8Q0b8s3xgN2v2bC8zQY1F1m1K3r0uH2s3kJ4yB+YfJj4b5s6c7d8e9f0g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+<script>
+  // generate QR pointing to trace page with lote param
+  function generateQR(url){
+    return 'https://chart.googleapis.com/chart?chs=300x300&cht=qr&chl=' + encodeURIComponent(url) + '&choe=UTF-8';
+  }
+
+  const loteDefault = 'EB2025-0034';
+  const traceUrl = (() => {
+    // If served from GH pages, use origin; else, assume same folder
+    const base = location.origin + location.pathname.substring(0, location.pathname.lastIndexOf('/')+1);
+    return base + 'trace.html?lote=' + loteDefault;
+  })();
+
+  const qrImg = document.getElementById('qr');
+  qrImg.src = generateQR(traceUrl);
+  document.getElementById('qrText').innerText = 'Lote: ' + loteDefault;
+
+  // download as PNG
+  document.getElementById('downloadBtn').addEventListener('click', () => {
+    const bag = document.getElementById('bag');
+    // increase scale for better resolution
+    html2canvas(bag, {scale:2, useCORS:true}).then(canvas => {
+      const link = document.createElement('a');
+      link.download = `ecobites_saco_${loteDefault}.png`;
+      link.href = canvas.toDataURL('image/png');
+      link.click();
+    }).catch(err => { alert('Erro ao gerar PNG: ' + err); });
+  });
+
+  document.getElementById('openLabelBtn').addEventListener('click', () => {
+    // open label.html if it exists
+    const base = location.origin + location.pathname.substring(0, location.pathname.lastIndexOf('/')+1);
+    window.open(base + 'label.html', '_blank');
+  });
+</script>
+
+</body>
+</html>
